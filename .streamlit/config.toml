@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#0072B2"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#EEF2F7"
+textColor = "#18324B"
+borderColor = "#D7DEE7"
+font = "sans serif"
+baseFontSize = 15
+baseRadius = "12px"
+showWidgetBorder = true
+chartCategoricalColors = ["#0072B2", "#D55E00", "#009E73", "#CC79A7"]
